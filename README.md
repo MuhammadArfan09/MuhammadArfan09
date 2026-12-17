@@ -79,15 +79,17 @@ me.say_hi()
 
 
 
+
 <h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadArfan09&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
+    src="https://gitshine.com/graph?username=MuhammadArfan09&theme=tokyo-night&area=true&hide_border=true"
     width="100%"
     alt="Contribution Activity Graph"
   />
 </div>
+
 
 
 
