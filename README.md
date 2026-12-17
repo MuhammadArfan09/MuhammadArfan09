@@ -78,14 +78,17 @@ me.say_hi()
 ## 📈 Contribution Activity
 
 
+
 <h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
   <img
-    src="https://github-act-graph.rodriaum.com/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadArfan09&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
     width="100%"
+    alt="Contribution Activity Graph"
   />
 </div>
+
 
 
 ---
