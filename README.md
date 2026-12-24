@@ -11,9 +11,7 @@
 
 </div>
 
----
-
-## 👨‍💻 About Me
+## <h2 align="center">About Me</h2>
 
 ```python
 class Arfan:
@@ -39,14 +37,12 @@ me = Arfan()
 me.say_hi()
 ```
 
-- 💻 Passionate about building software and solving problems.
-- 🤖 Exploring Machine Learning and Artificial Intelligence.
-- 🌱 Always learning new technologies.
-- 🚀 Turning ideas into meaningful projects.
+- Passionate about building software and solving problems.
+- Exploring Machine Learning and Artificial Intelligence.
+- Always learning new technologies.
+- Turning ideas into meaningful projects.
 
----
-
-## 🛠️ Tech Stack
+## <h2 align="center">Tech Stack</h2>
 
 ### Programming Languages
 <p>
@@ -63,9 +59,7 @@ me.say_hi()
   <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vscode,linux" />
 </p>
 
----
-
-## 🐍 Contribution Snake
+## <h2 align="center">Contribution Snake</h2>
 
 <div align="center">
 
@@ -75,12 +69,7 @@ me.say_hi()
 
 ---
 
-## 📈 Contribution Activity
-
-
-
-
-<h2 align="center">📈 Contribution Activity</h2>
+## <h2 align="center">Contribution Activity</h2>
 
 <div align="center">
   <img
@@ -97,7 +86,7 @@ me.say_hi()
 
 <div align="center">
 
-### 💭 Developer Mindset
+### Developer Mindset
 
 *"Great things are built one line of code at a time."*
 
